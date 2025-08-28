@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>app53-hello-display</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; }
+    p { font-size: 20px; color: #333; }
+  </style>
+</head>
+<body>
+  <h1>app53-hello-display 👋</h1>
+  <p>ボタンを押すと画面に「こんにちは！」を表示します</p>
+  <button id="helloBtn">実行</button>
+  <p id="result"></p>
+
+  <script>
+    /*---- 1) DOM参照 ---------------------------*/
+    const helloBtnEl = document.getElementById('helloBtn');
+    const resultEl = document.getElementById('result');
+
+    /*---- 2) 関数 ------------------------------*/
+    // TODO: resultEl.textContent に "こんにちは！" を代入する関数を作る
+    const greetingFunc = () => {
+      resultEl.textContent = 'こんにちは！';
+    };
+
+    /*---- 3) イベント登録 ----------------------*/
+    // TODO: ボタンがクリックされたときに関数を呼び出す
+    helloBtnEl.addEventListener('click', () => {
+      greetingFunc();
+    });
+  </script>
+</body>
+</html>
